@@ -24,10 +24,10 @@ export type BeyondItem = {
 
 export const beyondItems: BeyondItem[] = [
   { image: "/images/places/campus.jpg", label: "Biblioteca", alt: "Biblioteca da Unifamec" },
-  { image: "/images/places/classroom.jpg", label: "Laboratório de Informática", alt: "Laboratório de informática" },
-  { image: "/images/places/classroom.jpg", label: "Sala de Aula", alt: "Sala de aula" },
-  { image: "/images/places/library.jpg", label: "Biblioteca", alt: "Espaço de estudo na biblioteca" },
-  { image: "/images/places/city.jpg", label: "Auditório", alt: "Auditório da Unifamec" },
+  { image: "/images/places/classroom.jpg", label: "Laboratórios", alt: "Laboratórios" },
+  { image: "/images/places/classroom.jpg", label: "Hospital Simulado", alt: "Hospital Simulado" },
+  { image: "/images/places/library.jpg", label: "Cantina", alt: "Cantina da Unifamec" },
+  { image: "/images/places/city.jpg", label: "CAA e Salas de convivência", alt: "CAA e Salas de convivência da Unifamec" },
 ];
 
 export type GalleryItem = {
@@ -95,19 +95,19 @@ export const ingressTabs: IngressTab[] = [
   {
     label: "Medicina",
     options: [
-      { title: "ENEM", description: "Use sua nota do ENEM para concorrer", href: "#" },
-      { title: "PROVA ON-LINE", description: "Realize a prova online e aumente suas chances", href: "#" },
-      { title: "TRANSFERÊNCIA EXTERNA", description: "Transfira-se para outra instituição", href: "#" },
-      { title: "PORTADOR DE DIPLOMA", description: "Portador de diploma de curso superior", href: "#" },
+      { title: "ENEM", description: "Aproveite a sua nota do ENEM", href: "#" },
+      { title: "PROVA ON-LINE", description: "Faça sua prova on-line de onde estiver", href: "#" },
+      { title: "TRANSFERÊNCIA EXTERNA", description: "Transfira o seu curso para a UniFamec", href: "#" },
+      { title: "PORTADOR DE DIPLOMA", description: "Sua segunda graduação começa aqui", href: "#" },
     ],
   },
   {
     label: "Demais Cursos",
     options: [
-      { title: "ENEM", description: "Use sua nota do ENEM para concorrer", href: "#" },
-      { title: "PROVA ON-LINE", description: "Realize a prova online e aumente suas chances", href: "#" },
-      { title: "TRANSFERÊNCIA EXTERNA", description: "Transfira-se para outra instituição", href: "#" },
-      { title: "PORTADOR DE DIPLOMA", description: "Portador de diploma de curso superior", href: "#" },
+      { title: "ENEM", description: "Aproveite a sua nota do ENEM", href: "#" },
+      { title: "PROVA ON-LINE", description: "Faça sua prova on-line de onde estiver", href: "#" },
+      { title: "TRANSFERÊNCIA EXTERNA", description: "Transfira o seu curso para a UniFamec", href: "#" },
+      { title: "PORTADOR DE DIPLOMA", description: "Sua segunda graduação começa aqui", href: "#" },
     ],
   },
 ];

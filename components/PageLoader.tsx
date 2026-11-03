@@ -95,7 +95,7 @@ export default function PageLoader() {
       style={{ transitionDuration: `${FADE_DURATION}ms` }}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/logo-blue.png" alt="Unifamec" className="h-auto w-48 md:w-64" />
+      <img src="/logo-full-blue.png" alt="Unifamec" className="h-auto w-48 md:w-64" />
 
       <div className="h-1.5 w-48 overflow-hidden rounded-full bg-navy/10 md:w-64">
         <div

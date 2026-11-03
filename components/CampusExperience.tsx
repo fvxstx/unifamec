@@ -23,7 +23,6 @@ export default function CampusExperience() {
         <p className="mt-4 max-w-xl font-medium text-redDark text-xl leading-tight max-md:text-base">
           Estrutura pensada para proporcionar uma experiência acadêmica completa, unindo
           aprendizado, prática profissional, conforto e acolhimento.
-          Biblioteca, Laboratórios, Hospital Simulado, Cantina, CAA e Salas de convivência.
         </p>
       </Reveal>
 

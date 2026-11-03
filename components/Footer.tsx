@@ -12,8 +12,8 @@ const socials = [
 ];
 
 const courses = [
-  { label: "Cursos de Graduação", href: "#" },
-  { label: "Cursos de Pós Graduação", href: "#" },
+  { label: "Cursos de graduação", href: "#" },
+  { label: "Cursos de pós-graduação", href: "#" },
 ];
 
 export default function Footer() {
