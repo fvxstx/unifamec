@@ -7,14 +7,14 @@ export default function Hero() {
     <section className="relative overflow-hidden bg-gradiente bg-cover bg-center">
       <div className="container-x relative grid grid-cols-1 items-end gap-8 pt-8 pb-26 max-md:gap-5 max-md:pb-8 max-md:pt-6 lg:grid-cols-2 lg:gap-10 lg:pt-36 lg:pb-0">
         {/* Student photo */}
-        <div className="relative order-1 mx-auto aspect-[4/5] w-full max-w-xs max-md:absolute max-md:right-0 max-md:top-0 max-md:z-0 max-md:aspect-auto max-md:h-[300px] max-md:w-[58%] max-md:max-w-none lg:order-1 lg:aspect-auto lg:h-[920px] lg:max-w-none">
+        <div className="relative order-1 mx-auto aspect-[4/5] w-full max-w-sm max-md:absolute max-md:right-0 max-md:top-0 max-md:z-0 max-md:aspect-auto max-md:h-[360px] max-md:w-[65%] max-md:max-w-none lg:order-1 lg:aspect-auto lg:h-[1000px] lg:max-w-none">
           <Reveal variant="fade-right" duration={1100} className="absolute inset-0">
             <Image
-              src="/images/man-hero.png"
-              alt="Estudante da UniFamec sorrindo, vestindo jaqueta jeans"
+              src="/images/woman-hero.png"
+              alt="Estudante da UniFamec sorrindo, usando camisa branca e mochila"
               fill
               priority
-              className="rounded-3xl object-cover object-top lg:rounded-none lg:rounded-tr-[2.5rem] lg:object-center"
+              className="origin-bottom scale-[1.15] rounded-3xl object-cover object-top lg:rounded-none lg:rounded-tr-[2.5rem] lg:object-center"
               sizes="(min-width: 1024px) 45vw, 90vw"
             />
           </Reveal>
