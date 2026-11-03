@@ -6,15 +6,14 @@ import {
 import Reveal from "@/components/Reveal";
 
 const socials = [
-  { label: "WhatsApp", href: "#", Icon: PiWhatsappLogoBold },
-  { label: "Instagram", href: "#", Icon: PiInstagramLogoBold },
-  { label: "LinkedIn", href: "#", Icon: PiLinkedinLogoBold },
+  { label: "WhatsApp", href: "https://wa.me/+557131863298", Icon: PiWhatsappLogoBold },
+  { label: "Instagram", href: "https://www.instagram.com/unifamec_edu/", Icon: PiInstagramLogoBold },
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/unifamecedu/", Icon: PiLinkedinLogoBold },
 ];
 
 const courses = [
   { label: "Cursos de Graduação", href: "#" },
   { label: "Cursos de Pós Graduação", href: "#" },
-  { label: "Cursos Técnicos", href: "#" },
 ];
 
 export default function Footer() {
@@ -66,19 +65,18 @@ export default function Footer() {
             </h3>
             <ul className="mt-1 text-xs leading-relaxed lg:text-[13px]">
               <li>
-                <strong className="font-bold">Telefone</strong>: 1111-111
+                <strong className="font-bold">Telefone</strong>: (71) 3186-3298
               </li>
               <li>
-                <strong className="font-bold">WhatsApp</strong>: (11)
-                9999-99999
+                <strong className="font-bold">WhatsApp</strong>: (71) 3186-3298
               </li>
               <li>
                 <strong className="font-bold">e-mail</strong>:{" "}
                 <a
-                  href="mailto:contato@unifamec.edu.br"
+                  href="mailto:vestibular@unifamec.edu.br"
                   className="hover:underline max-md:break-all"
                 >
-                  contato@unifamec.edu.br
+                  vestibular@unifamec.edu.br
                 </a>
               </li>
             </ul>
@@ -96,6 +94,7 @@ export default function Footer() {
                   href={href}
                   aria-label={label}
                   className="transition hover:opacity-80"
+                  no-referrer
                 >
                   <Icon size={26} />
                 </a>

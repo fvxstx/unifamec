@@ -11,7 +11,7 @@ export default function Hero() {
           <Reveal variant="fade-right" duration={1100} className="absolute inset-0">
             <Image
               src="/images/man-hero.png"
-              alt="Estudante da Unifamec sorrindo, vestindo jaqueta jeans"
+              alt="Estudante da UniFamec sorrindo, vestindo jaqueta jeans"
               fill
               priority
               className="rounded-3xl object-cover object-top lg:rounded-none lg:rounded-tr-[2.5rem] lg:object-center"

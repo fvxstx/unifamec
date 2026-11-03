@@ -16,15 +16,14 @@ export default function CampusExperience() {
     <section className="container-x relative z-10">
       <Reveal variant="fade-up">
         <h2 className="max-w-2xl font-sans text-4xl font-bold leading-tight text-navy max-md:text-3xl sm:text-5xl md:text-6xl">
-          Sua Universidade <span className="text-redDark"> Vai Além</span> da sala
-          de aula.
+          EDUCAÇÃO <span className="text-redDark"> PARA ALÉM</span> DA SALA DE AULA.
         </h2>
       </Reveal>
       <Reveal variant="fade-up" delay={150}>
         <p className="mt-4 max-w-xl font-medium text-redDark text-xl leading-tight max-md:text-base">
-          Uma estrutura completa, com ambientes modernos e espaços preparados para
-          você aprender na prática, desenvolver suas habilidades e viver cada
-          etapa da sua jornada universitária.
+          Estrutura pensada para proporcionar uma experiência acadêmica completa, unindo
+          aprendizado, prática profissional, conforto e acolhimento.
+          Biblioteca, Laboratórios, Hospital Simulado, Cantina, CAA e Salas de convivência.
         </p>
       </Reveal>
 

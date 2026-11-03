@@ -59,13 +59,12 @@ export default function Gallery() {
     <section className="container-x relative z-10 mt-36 max-md:mt-20">
       <Reveal variant="fade-up">
         <h2 className="max-w-md font-sans text-3xl font-black leading-tight text-navy sm:text-4xl md:text-5xl">
-          Memórias que criamos juntos!
+          MEMÓRIAS QUE CRIAMOS JUNTOS!
         </h2>
       </Reveal>
       <Reveal variant="fade-up" delay={150}>
         <p className="mt-4 max-w-xl text-lg font-semibold leading-relaxed text-navy max-md:text-base">
-          Uma estrutura completa, com ambientes modernos e espaços preparados para
-          você aprender na prática, desenvolver suas
+          Projetos, eventos, ações e muito mais. Tudo para unir você à nossa história.
         </p>
       </Reveal>
 

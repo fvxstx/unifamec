@@ -57,12 +57,12 @@ export default function SocialFeed() {
       <div className="container-x relative">
         <Reveal variant="fade-up">
           <h2 className="max-w-md font-sans text-4xl font-black leading-tight text-white max-md:text-3xl sm:text-6xl">
-            Acompanhe a Unifamec
+            Acompanhe a UniFamec
           </h2>
         </Reveal>
         <Reveal variant="fade-up" delay={150}>
           <p className="mt-3 text-xl font-medium text-white">
-            Nos siga nas redes sociais!
+            Siga-nos nas redes sociais.
           </p>
         </Reveal>
       </div>

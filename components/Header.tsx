@@ -6,7 +6,7 @@ import { Menu, X } from "lucide-react";
 import Image from "next/image";
 
 const navLinks = [
-  { label: "Unifamec", href: "#unifamec" },
+  { label: "UniFamec", href: "#unifamec" },
   { label: "Cursos", href: "#cursos" },
   { label: "Experiência", href: "#experiencia" },
 ];

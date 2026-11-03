@@ -7,12 +7,7 @@ export const courseTypes: CourseType[] = [
   {
     title: "Graduações",
     description:
-      "Escolha a formação que mais combina com seus objetivos e com o futuro que você quer construir.",
-  },
-  {
-    title: "Graduação Tecnológica",
-    description:
-      "Escolha a formação que mais combina com seus objetivos e com o futuro que você quer construir.",
+      "ADMINISTRAÇÃO, CIÊNCIAS DA COMPUTAÇÃO, DIREITO, FISIOTERAPIA, ENFERMAGEM, ENGENHARIAS, PEDAGOGIA E PSICOLOGIA.",
   },
   {
     title: "Pós-Graduação",
@@ -101,16 +96,18 @@ export const ingressTabs: IngressTab[] = [
     label: "Medicina",
     options: [
       { title: "ENEM", description: "Use sua nota do ENEM para concorrer", href: "#" },
-      { title: "FIES", description: "Financiamento estudantil do governo federal", href: "#" },
-      { title: "ProUni", description: "Bolsas de estudo de 50% ou 100%", href: "#" },
+      { title: "PROVA ON-LINE", description: "Realize a prova online e aumente suas chances", href: "#" },
+      { title: "TRANSFERÊNCIA EXTERNA", description: "Transfira-se para outra instituição", href: "#" },
+      { title: "PORTADOR DE DIPLOMA", description: "Portador de diploma de curso superior", href: "#" },
     ],
   },
   {
     label: "Demais Cursos",
     options: [
       { title: "ENEM", description: "Use sua nota do ENEM para concorrer", href: "#" },
-      { title: "FIES", description: "Financiamento estudantil do governo federal", href: "#" },
-      { title: "ProUni", description: "Bolsas de estudo de 50% ou 100%", href: "#" },
+      { title: "PROVA ON-LINE", description: "Realize a prova online e aumente suas chances", href: "#" },
+      { title: "TRANSFERÊNCIA EXTERNA", description: "Transfira-se para outra instituição", href: "#" },
+      { title: "PORTADOR DE DIPLOMA", description: "Portador de diploma de curso superior", href: "#" },
     ],
   },
 ];
