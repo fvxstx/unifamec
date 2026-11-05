@@ -7,7 +7,7 @@ export const courseTypes: CourseType[] = [
   {
     title: "Graduações",
     description:
-      "ADMINISTRAÇÃO, CIÊNCIAS DA COMPUTAÇÃO, DIREITO, FISIOTERAPIA, ENFERMAGEM, ENGENHARIAS, PEDAGOGIA E PSICOLOGIA.",
+      "Administração, Ciências Da Computação, Direito, Fisioterapia, Enfermagem, Engenharias, Pedagogia, Psicologia.",
   },
   {
     title: "Pós-Graduação",
