@@ -105,13 +105,21 @@ export default function SocialFeed() {
 
               {/* square photo */}
               <div className="relative aspect-square w-full">
-                <Image
-                  src={post.image}
-                  alt={`Post do Instagram ${post.handle}`}
-                  fill
-                  className="object-cover"
-                  sizes="(min-width: 768px) 400px, 320px"
-                />
+                <a
+                  href={post.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Abrir post do Instagram de ${post.handle}`}
+                  className="absolute inset-0"
+                >
+                  <Image
+                    src={post.image}
+                    alt={`Post do Instagram ${post.handle}`}
+                    fill
+                    className="object-cover"
+                    sizes="(min-width: 768px) 400px, 320px"
+                  />
+                </a>
               </div>
 
               {/* footer actions */}

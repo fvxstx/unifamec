@@ -12,7 +12,7 @@ type Banner = {
 
 const banners: Banner[] = [
   {
-    image: "/images/places/campus.jpg",
+    image: "/images/places/unifamec.jpg",
     alt: "Estudantes estudando em grupo com notebooks",
     titleParts: ["A UNIFAMEC", "", ""],
     imageOnRight: true,

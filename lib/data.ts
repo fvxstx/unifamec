@@ -23,11 +23,11 @@ export type BeyondItem = {
 };
 
 export const beyondItems: BeyondItem[] = [
-  { image: "/images/places/campus.jpg", label: "Biblioteca", alt: "Biblioteca da Unifamec" },
-  { image: "/images/places/classroom.jpg", label: "Laboratórios", alt: "Laboratórios" },
-  { image: "/images/places/classroom.jpg", label: "Hospital Simulado", alt: "Hospital Simulado" },
-  { image: "/images/places/library.jpg", label: "Cantina", alt: "Cantina da Unifamec" },
-  { image: "/images/places/city.jpg", label: "CAA e Salas de convivência", alt: "CAA e Salas de convivência da Unifamec" },
+  { image: "/images/places/library.jpg", label: "Biblioteca", alt: "Biblioteca da Unifamec" },
+  { image: "/images/places/lab.jpg", label: "Laboratórios", alt: "Laboratórios" },
+  { image: "/images/places/hospital.jpg", label: "Hospital Simulado", alt: "Hospital Simulado" },
+  { image: "/images/places/lunch.jpg", label: "Cantina", alt: "Cantina da Unifamec" },
+  { image: "/images/places/caa.jpg", label: "CAA e Salas de convivência", alt: "CAA e Salas de convivência da Unifamec" },
 ];
 
 export type GalleryItem = {
@@ -36,30 +36,59 @@ export type GalleryItem = {
 };
 
 export const galleryItems: GalleryItem[] = [
-  { image: "/images/gallery/gallery-1.jpg", alt: "Sala de aula moderna" },
-  { image: "/images/gallery/gallery-2.jpg", alt: "Estudantes confraternizando" },
-  { image: "/images/gallery/gallery-3.jpg", alt: "Turma reunida em aula" },
-  { image: "/images/gallery/gallery-4.jpg", alt: "Formatura Unifamec" },
-  { image: "/images/gallery/gallery-5.jpg", alt: "Estudantes no campus" },
-  { image: "/images/gallery/gallery-6.jpg", alt: "Colação de grau" },
-  { image: "/images/gallery/gallery-7.jpg", alt: "Grupo de amigos no campus" },
-  { image: "/images/gallery/gallery-8.jpg", alt: "Estudante sorrindo" },
-  { image: "/images/gallery/gallery-9.jpg", alt: "Evento acadêmico" },
+  { image: "/images/gallery/UNIFAMEC-1.jpg", alt: "Sala de aula moderna" },
+  { image: "/images/gallery/UNIFAMEC-2.jpg", alt: "Estudantes confraternizando" },
+  { image: "/images/gallery/UNIFAMEC-3.jpg", alt: "Turma reunida em aula" },
+  { image: "/images/gallery/UNIFAMEC-4.jpg", alt: "Formatura Unifamec" },
+  { image: "/images/gallery/UNIFAMEC-5.jpg", alt: "Estudantes no campus" },
+  { image: "/images/gallery/UNIFAMEC-6.jpg", alt: "Colação de grau" },
+  { image: "/images/gallery/UNIFAMEC-7.jpg", alt: "Grupo de amigos no campus" },
+  { image: "/images/gallery/UNIFAMEC-8.jpg", alt: "Estudante sorrindo" },
+  { image: "/images/gallery/UNIFAMEC-9.jpg", alt: "Evento acadêmico" },
 ];
 
 export type SocialPost = {
   image: string;
   handle: string;
+  link: string;
 };
 
 export const socialPosts: SocialPost[] = [
-  { image: "/images/instagram/insta-1.jpg", handle: "@unifamec_edu" },
-  { image: "/images/instagram/insta-1.jpg", handle: "@unifamec_edu" },
-  { image: "/images/instagram/insta-1.jpg", handle: "@unifamec_edu" },
-  { image: "/images/instagram/insta-1.jpg", handle: "@unifamec_edu" },
-  { image: "/images/instagram/insta-1.jpg", handle: "@unifamec_edu" },
-  { image: "/images/instagram/insta-1.jpg", handle: "@unifamec_edu" },
-  { image: "/images/instagram/insta-1.jpg", handle: "@unifamec_edu" },
+  {
+    image: "/images/instagram/insta-1.png",
+    handle: "@unifamec_edu",
+    link: "https://www.instagram.com/p/De2Jw3WjF4J/?img_index=1",
+  },
+  {
+    image: "/images/instagram/insta-2.png",
+    handle: "@unifamec_edu",
+    link: "https://www.instagram.com/p/De9dgWaGxQe/?img_index=1",
+  },
+  {
+    image: "/images/instagram/insta-3.png",
+    handle: "@unifamec_edu",
+    link: "https://www.instagram.com/p/Dgpm7aoMeyY/",
+  },
+  {
+    image: "/images/instagram/insta-4.png",
+    handle: "@unifamec_edu",
+    link: "https://www.instagram.com/p/DgQm4iNIIKj/?img_index=1",
+  },
+  {
+    image: "/images/instagram/insta-5.png",
+    handle: "@unifamec_edu",
+    link: "https://www.instagram.com/p/Df1_Pa9jfkg/?img_index=1",
+  },
+  {
+    image: "/images/instagram/insta-6.png",
+    handle: "@unifamec_edu",
+    link: "https://www.instagram.com/p/DewbtgVjpYG/",
+  },
+  {
+    image: "/images/instagram/insta-7.png",
+    handle: "@unifamec_edu",
+    link: "https://www.instagram.com/p/DeeaalDlXYP/",
+  },
 ];
 
 export const courseOptions = [

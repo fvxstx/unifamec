@@ -94,7 +94,7 @@ export default function Footer() {
                   href={href}
                   aria-label={label}
                   className="transition hover:opacity-80"
-                  no-referrer
+                  target="_blank" rel="noopener noreferrer"
                 >
                   <Icon size={26} />
                 </a>
