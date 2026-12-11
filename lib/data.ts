@@ -124,19 +124,19 @@ export const ingressTabs: IngressTab[] = [
   {
     label: "Medicina",
     options: [
-      { title: "ENEM", description: "Aproveite a sua nota do ENEM", href: "https://ivestibular.com.br/unifamec" },
-      { title: "PROVA ON-LINE", description: "Faça sua prova on-line de onde estiver", href: "https://ivestibular.com.br/unifamec" },
-      { title: "TRANSFERÊNCIA EXTERNA", description: "Transfira o seu curso para a UniFamec", href: "https://ivestibular.com.br/unifamec" },
-      { title: "PORTADOR DE DIPLOMA", description: "Sua segunda graduação começa aqui", href: "https://ivestibular.com.br/unifamec" },
+      { title: "ENEM", description: "Aproveite a sua nota do ENEM", href: "https://www.aietec.com.br/concurso/processo_seletivo/unifamec-processo-seletivo-medicina-aproveitamento-do-enem-20271" },
+      { title: "PROVA ON-LINE", description: "Faça sua prova on-line de onde estiver", href: "https://www.aietec.com.br/concurso/processo_seletivo/unifamec-processo-seletivo-vestibular-tradicional-20271-online-1212" },
+      { title: "TRANSFERÊNCIA EXTERNA", description: "Transfira o seu curso para a UniFamec", href: "https://www.aietec.com.br/concurso/processo_seletivo/unifamec-processo-seletivo-de-transferencia-externa-20271" },
+      { title: "PORTADOR DE DIPLOMA", description: "Sua segunda graduação começa aqui", href: "https://www.aietec.com.br/concurso/processo_seletivo/unifamec-processo-seletivo-de-avaliao-de-desempenho-para-portador-de-diploma-20271" },
     ],
   },
   {
     label: "Demais Cursos",
     options: [
-      { title: "ENEM", description: "Aproveite a sua nota do ENEM", href: "https://www.aietec.com.br/home/index?q=unifamec" },
-      { title: "PROVA ON-LINE", description: "Faça sua prova on-line de onde estiver", href: "https://www.aietec.com.br/home/index?q=unifamec" },
-      { title: "TRANSFERÊNCIA EXTERNA", description: "Transfira o seu curso para a UniFamec", href: "https://www.aietec.com.br/home/index?q=unifamec" },
-      { title: "PORTADOR DE DIPLOMA", description: "Sua segunda graduação começa aqui", href: "https://www.aietec.com.br/home/index?q=unifamec" },
+      { title: "ENEM", description: "Aproveite a sua nota do ENEM", href: "https://ivestibular.com.br/unifamec" },
+      { title: "PROVA ON-LINE", description: "Faça sua prova on-line de onde estiver", href: "https://ivestibular.com.br/unifamec" },
+      { title: "TRANSFERÊNCIA EXTERNA", description: "Transfira o seu curso para a UniFamec", href: "https://ivestibular.com.br/unifamec" },
+      { title: "PORTADOR DE DIPLOMA", description: "Sua segunda graduação começa aqui", href: "https://ivestibular.com.br/unifamec" },
     ],
   },
 ];

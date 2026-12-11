@@ -58,6 +58,8 @@ export default function IngressCard() {
           <li key={option.title}>
             <a
               href={option.href}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group flex items-center justify-between gap-4 rounded-xl border border-navy/20 px-4 py-3 transition hover:border-coral"
             >
               <span>
